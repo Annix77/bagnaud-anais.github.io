@@ -1,0 +1,104 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif, sans-serif;
+
+}
+
+
+html {
+    background-color: rgb(165, 165, 165);  
+    background-position : top;
+}
+
+
+body {
+    background-image: url("../IMAGE/fOND\ D\'Ecran\ windows.webp");
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+.menu {
+    display: flex;   
+    height: 65px;
+    justify-content: flex-end;  
+    gap:20px;            
+    background : linear-gradient(90deg,rgba(0, 0, 80, 1) 28%, rgba(20, 20, 125, 1) 79%, rgba(64, 64, 135, 1) 100%);      
+    border: 2px solid #808080;
+    border-top-color: #000000;
+    border-left-color: #ffffff;
+    list-style: none;
+    margin: 10;
+    padding: 5;
+}
+
+.menu a {
+    display:flex;         
+    color: #ffffff;      
+    margin: 0.2rem;              
+    border: 0.5px solid #ffffff;   
+    border-radius: 1;
+    transition: all 1s ;
+}
+
+.menu a:hover,
+.menu a:hover.actif{
+    background-color:#ffe843;
+    color: #000050;
+    border-color: #ffe843;
+}
+
+li {
+    margin: 0 15px;  
+}
+
+ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    margin: 5;
+    padding: 5;
+}
+
+
+H1 {
+    color :rgba(0, 0, 80, 1);
+    text-align: center;
+    font-size: 100px;
+    margin-top : 200px;
+}
+
+H2 {
+    color :rgb(0, 0, 0);
+    text-align: center;
+    font-size: 30px;
+    margin-top : 50px;
+}
+
+footer{
+    width: 100%;
+    Flex:2;
+    height : 60px;
+    background-color: #ffdc2e;
+    position:sticky;
+    bottom: 0.001%;
+    box-shadow: 0px 0px 15px #333;
+    background: #ffffff;
+    border: 2px solid #808080;
+    border-top-color: #ffffff;
+    border-left-color: #ffffff;
+    padding:5px;
+}
+
+.input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color:#000050
+
+}

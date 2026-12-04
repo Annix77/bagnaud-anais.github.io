@@ -1,0 +1,388 @@
+/*Projet intégration*/
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif, sans-serif;
+
+}
+
+
+
+html {
+    background-color: rgb(1, 1, 122);  
+}
+
+
+
+figure {
+  float: right;
+  text-align: center;
+  font-style: italic;
+  font-size: smaller;
+  text-indent: 0;
+  border: thin silver solid;
+  margin: 0.5em;
+  padding: 0.5em;
+}
+
+
+
+/*nav a = text menu*/
+
+
+.menu {
+    display: flex;   
+    height: 65px;
+    position: sticky;
+    justify-content: flex-end;  
+    gap:20px;            
+    background : linear-gradient(90deg,rgba(0, 0, 80, 1) 28%, rgba(20, 20, 125, 1) 79%, rgba(64, 64, 135, 1) 100%);      
+    border: 2px solid #808080;
+    border-top-color: #000000;
+    border-left-color: #ffffff;
+    list-style: none;
+    margin: 10;
+    padding: 5;
+}
+
+.menu a {
+    display:flex;      
+    color: #ffffff;      
+    margin: 0.2rem;              
+    border: 0.5px solid #ffffff;   
+    border-radius: 1;
+    transition: all 1s ;
+}
+
+.menu a:hover,
+.menu a:hover.actif{
+    background-color:#ffe843;
+    color: #000050;
+    border-color: #ffe843;
+}
+
+.icon {
+position: relative;
+}
+
+
+
+li {
+    margin: 0 15px;
+    list-style : none;
+}
+
+ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    margin: 5;
+    padding: 5;
+}
+
+
+.photo-profil {
+    width: auto;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    display: inline-block;
+    background-color: #0d0055;
+    box-shadow: 0px 0px 50px #ffffff;
+    float :none;
+}
+
+
+/*FENETRE 1*/
+
+
+.fenetre1 {
+    width: auto;
+    background: #d4d0c8;
+    border: 2px solid #808080;
+    border-top-color: #ffffff;
+    border-left-color: #ffffff;
+}
+    
+    .conteneur1 {
+        display: flex;
+        justify-content: flex-end; 
+        padding: 20px;
+    }
+ 
+    .barre-titre {
+        background: #0a246a;
+        color: white;
+        padding: 10px;
+        font-weight: bold;
+    }
+
+    .barre-titre img {
+        position: sticky;
+        gap: calc(20px + 10%);
+        height: 15px;
+    
+    }
+
+
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 30px;
+    width: 90%;
+    margin: auto;
+}
+
+.contact,
+.diplome {
+    flex: 2;
+    padding: 20px;
+    background-color: #10005215;
+    border-radius: 5px;
+    color: black;
+}
+
+.paint {
+    width: 50%;
+    flex: 2;
+    position: center;
+    margin: 20px;
+    margin-top: 20px;
+    background: #ffffff;
+    border: 2px solid #808080;
+    border-top-color: #ffffff;
+    border-left-color: #ffffff;
+    padding: 10px;
+}
+
+
+body {
+    background-image: url("IMAGE/fOND\ D\'Ecran\ windows.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+
+.right {
+   float: right;
+}
+
+.left {
+   float: left;
+}
+
+ /*PARTIE CV*/
+ 
+
+
+
+footer{
+    width: 100%;
+    Flex:2;
+    height :60px;
+    background-color: #ffdc2e;
+    position:sticky;
+    bottom: 0.001%;
+    box-shadow: 0px 0px 15px #333;
+    background: #ffffff;
+    border: 2px solid #808080;
+    border-top-color: #ffffff;
+    border-left-color: #ffffff;
+    padding:5px;
+}
+
+
+/*SECTIONS structure partie*/
+section{
+    display: flex; 
+    flex-flow: row wrap;
+    justify-content: center;
+    width: 100%;
+    padding-bottom: 20px;
+    margin: 20px auto;
+    box-shadow: 0px 0px 10px #ffffff;
+    background-color: rgba(255, 255, 255, 0.6);
+
+}
+
+section h2{
+    width: 90%;
+}
+section > div{
+    width: 90%;
+}
+
+/*SECTION Photo profil*/
+
+.photo img{
+    width: 120px;
+    height: 120px;
+    box-shadow: 0px 0px 10px #777;
+    border-radius: 70%;
+    margin-top: 20%;
+}
+
+/*Cadre contact*/
+.contact{
+    display: block;
+    text-align: center;
+    padding: 10px;
+    margin: 10px auto 30px auto;
+    color: #fff;
+    background-color: #000000;
+    box-shadow: 0px 0px 30px #ccc;
+    border-radius: 5px;
+
+}
+
+.contact-flex{
+	display: flex;
+	flex-flow: row wrap;
+	align-items: center;
+}
+
+.contact-flex p:first-child{
+	flex: 0 0 40%
+}
+
+.contact-flex p:last-child{
+	flex: 0 0 60%;
+}
+
+/*SECTION FORMATION*/
+.exp{
+    display: flex;
+    flex-flow: row wrap;
+    border-bottom: 1px solid #d32424;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+.exp-info{
+    display: flex;
+    flex-flow: column wrap;
+}
+.exp-logo{
+    flex: 0 0 25%;
+    max-width: 100px;
+}
+.exp-info{
+    flex: 0 0 70%;
+    margin-left: auto;
+}
+.exp img{
+    width: 100%;
+}
+.exp h3{
+    font-size:  1.2em;
+}
+.exp h4{
+    font-size:  1em;
+    font-weight: normal;
+}
+
+
+
+
+
+
+
+
+h1 {
+	text-align: center;
+	margin-left: 0em;
+	font-size: 2rem;
+	top: -20%;
+	left: 50%;
+	right: 50%;
+}
+
+
+
+
+
+
+
+/*SECTION COMPETENCES*/
+.h3gauche{
+    width: 90%;
+}
+.comp{
+    display:flex;
+    flex-flow: row wrap;
+    margin-bottom: 10px;
+}
+.comp p{
+    flex: 0 0 40%;
+}
+.conteneur-barre{
+    flex: 0 0 60%;
+    border-radius: 5px;
+    background-color: grey;
+    border-bottom: 1px ridge rgb(255, 255, 255);
+}
+.barre{
+    display: block;
+    height: 100%;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.c85{
+    width: 85%;
+    background-color: #000050;
+}
+.c90{
+    width: 90%;
+    background-color: #000050;
+}
+
+.c95{
+    width: 95%;
+    background-color: rgb(114, 68, 187);
+}
+
+.c30{
+    width: 30%;
+    background-color: #000050;
+}
+.c100{
+    width: 70%;
+    background-color: #000050;
+    border-radius: 5px;
+}
+.comp2{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+.conteneur-barre2{
+    flex: 0 0 100%;
+    height: 0.5em;
+    margin-bottom: 0.25em;
+    border-radius: 5px;
+    background-color: rgb(65, 63, 68);
+}
+
+
+/*Section langues*/
+
+
+.langues{
+    flex: 0 1 50%;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.langues img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 15px #000050;
+}
